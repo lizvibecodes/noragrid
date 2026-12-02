@@ -1,0 +1,10 @@
+{
+  "description": "Presents a business brand online with a polished website that helps customers explore its offerings, learn about the company, and get in touch.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
