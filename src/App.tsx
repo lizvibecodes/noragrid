@@ -50,7 +50,7 @@ export default function App() {
       <section className="hero" id="top">
         <img
           className="hero-image"
-          src="/images/noragrid-home.png"
+          src={`${import.meta.env.BASE_URL}images/noragrid-home.png`}
           alt="Contemporary home with an integrated dark solar roof at dusk"
         />
         <div className="hero-shade" />
